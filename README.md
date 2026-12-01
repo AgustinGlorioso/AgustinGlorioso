@@ -1,8 +1,6 @@
 ## Hola, soy Agustín
 
-Estudiante de **Ingeniería en Informática** en la Universidad Nacional del Litoral (Santa Fe, Argentina), con todas las materias aprobadas. Trabajo en **Machine Learning y Ciencia de Datos**, y lo que más me interesa es saber si un modelo funciona fuera del laboratorio: probarlo con datos que nunca vio, medir cuánto confía en sí mismo y entender por qué falla.
-
-Ahora estoy terminando mi proyecto final de carrera (visión por computadora sobre hardware embebido, junto a una empresa) y **busco realizar mi Práctica Profesional Supervisada** en ML o Ciencia de Datos.
+Estudiante de **Ingeniería en Informática** en la Universidad Nacional del Litoral (Santa Fe, Argentina).
 
 ### Proyectos
 
