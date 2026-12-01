@@ -15,7 +15,6 @@ Estudiante de **Ingeniería en Informática** en la Universidad Nacional del Lit
 
 - **ML y datos:** Python · PyTorch · scikit-learn · statsmodels · pandas · NumPy · SciPy · OpenCV · Google Earth Engine
 - **Desarrollo:** FastAPI · SQLAlchemy · SQL · React · Git · pytest
-- **Forma de trabajo:** desarrollo con agentes de IA, con reglas claras y validación de cada resultado (ejemplo en [eurosat-argentina](https://github.com/AgustinGlorioso/eurosat-argentina#trabajo-con-agentes-de-ia))
 
 ### Contacto
 
