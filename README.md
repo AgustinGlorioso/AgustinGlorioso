@@ -15,9 +15,9 @@ Ahora estoy terminando mi proyecto final de carrera (visión por computadora sob
 
 ### Herramientas
 
-**ML y datos:** Python · PyTorch · scikit-learn · statsmodels · pandas · NumPy · SciPy · OpenCV · Google Earth Engine
-**Desarrollo:** FastAPI · SQLAlchemy · SQL · React · Git · pytest
-**Forma de trabajo:** desarrollo con agentes de IA, con reglas claras y validación de cada resultado (ejemplo en [eurosat-argentina](https://github.com/AgustinGlorioso/eurosat-argentina#trabajo-con-agentes-de-ia))
+- **ML y datos:** Python · PyTorch · scikit-learn · statsmodels · pandas · NumPy · SciPy · OpenCV · Google Earth Engine
+- **Desarrollo:** FastAPI · SQLAlchemy · SQL · React · Git · pytest
+- **Forma de trabajo:** desarrollo con agentes de IA, con reglas claras y validación de cada resultado (ejemplo en [eurosat-argentina](https://github.com/AgustinGlorioso/eurosat-argentina#trabajo-con-agentes-de-ia))
 
 ### Contacto
 
